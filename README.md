@@ -54,3 +54,8 @@ O código deste projeto está disponível sob **GNU AGPL-3.0-only**. PySwissEph 
 Pull requests e issues são bem-vindos. Leia [CONTRIBUTING.md](CONTRIBUTING.md) antes de enviar alterações.
 
 **Autor:** Fabio Lopes.
+
+## Informações oficiais
+- [Política de privacidade](PRIVACIDADE.md)
+- [Termos de uso](TERMOS.md)
+- [Suporte](SUPORTE.md)
