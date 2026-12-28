@@ -1,0 +1,26 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Calcule meu mapa natal e verifique os trânsitos de hoje.",
+      "Analise meus ciclos profissionais e familiares dos próximos 12 meses.",
+      "Calcule minha revolução solar."
+    ],
+    "developerName": "Fabio Lopes",
+    "displayName": "Astro Personal",
+    "longDescription": "Mapas natais, trânsitos, ciclos, sinastria, astrocartografia e planejamento simbólico, com protocolos de cálculo, privacidade e auditoria.",
+    "shortDescription": "Astrologia personalizada"
+  },
+  "name": "astro-personal",
+  "version": "2.0.0",
+  "description": "Astrologia pessoal com cálculos locais verificáveis, ciclos, sinastria, carreira, calendário e análise simbólica responsável.",
+  "author": {
+    "name": "Fabio Lopes"
+  },
+  "keywords": [],
+  "skills": "./skills",
+  "license": "AGPL-3.0-only"
+}

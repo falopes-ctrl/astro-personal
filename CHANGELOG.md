@@ -1,0 +1,7 @@
+# Histórico de versões
+
+## 2.0.0
+- Ampliação de quatro para doze habilidades.
+- Novos modos de cálculo e verificações locais.
+- Suíte com 19 testes de dados fictícios.
+- Edição pública com licença AGPL-3.0-only, documentação em português e integração contínua.

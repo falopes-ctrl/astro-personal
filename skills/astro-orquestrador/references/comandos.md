@@ -1,0 +1,23 @@
+# Comandos conversacionais
+Todos são atalhos tratados pelo orquestrador, sem servidor ou registro de slash commands no aplicativo.
+| Comando | Roteamento |
+|---|---|
+| /mapa | natal + mapa-natal-avancado |
+| /hoje, /semana, /mes, /ano | transits e calendar; horizonte local |
+| /carreira | carreira e planejamento |
+| /financeiro | dinheiro e reflexão |
+| /familia | relações e contexto |
+| /sinastria, /composto | synastry, com consentimento |
+| /revolucao | solar-return; local do retorno |
+| /progressoes | progressions |
+| /retorno | returns, planeta e intervalo |
+| /eclipses | eclipses |
+| /estacoes, /lunacoes | stations, lunations |
+| /melhor-data | election, datas factíveis e local do evento |
+| /astrocartografia | astrocartography |
+| /retrospectiva | retrospectiva, fatos fornecidos |
+| /auditoria | audit + fontes e verificação |
+| /painel | natal --svg, transits, calendar, resumo |
+| /ajuda | lista de comandos |
+
+CLI local: `python astro2.py natal --birth 2000-01-01T12:00 --tz UTC --lat 0 --lon 0 --svg`. Datas de exemplo fictícias. Para modos de intervalo, --at e --end (ISO no fuso indicado). --fast inclui Sol a Vênus e Lua no calendário (máx. 366 dias). Para sinastria use --birth2 --tz2 --lat2 --lon2. Para retorno solar use --year e opcionalmente --return-lat --return-lon. Eleição usa os dois últimos parâmetros para o local do evento. Dados pessoais apenas na sessão, nunca em fixtures, pacote ou APIs externas.

@@ -1,0 +1,10 @@
+---
+name: transitos-calendario
+description: Use para horóscopo personalizado diário, mensal, anual, retrogradações, eclipses, calendário de trânsitos e aspectos exatos ao mapa natal.
+---
+# Trânsitos e calendário
+Calcule posições para data solicitada e aspectos ao mapa natal (inclusive ASC/MC se válidos). Não confunda trânsitos por casa natal com casas do momento. Default de orbe de trânsito: 2 graus; informe o orbe e se aplicante/separativo quando verificado. Para calendário, localizar raízes da diferença angular normalizada de cada aspecto orientado, pesquisar ambos os sentidos de sextil/quadratura/trígono, separar passagens diretas e retrógradas, usar bisseção e UTC antes de converter ao fuso. Não usar cruzamentos artificiais na descontinuidade de 180°. Usar amostragem adequada à velocidade; para Lua e eventos rápidos, passos menores; estações tangenciais podem não produzir mudança de sinal, verificar extremos e declarar limitações. Eclipses exigem rotina astronômica específica, nunca presumir que toda lunação seja eclipse.
+Script em ../mapa-natal/scripts/astro.py: comando `transits` calcula aspectos em um instante; `calendar` pesquisa cruzamentos dos planetas de Marte a Plutão por padrão (passo de 6h). Não inclui eclipses, estações nem contatos tangenciais; calcular separadamente quando solicitado. Priorizar ciclo lento, orbe, repetições, casa e contexto; não inventar eventos de vida. Para calendário longo, agrupar datas e separar reflexões de fatos. 
+
+## Motor v2
+Prefira `astro2.py transits|calendar|stations|lunations|eclipses`. Calendário inclui cortes em estações e deduplicação; contatos quase tangenciais sem cruzamento não são garantidos; não prometer janelas de orbe completas. Eclipses são globais (máximo em UTC), sem cálculo local de visibilidade. Relacionar longitude da Lua/Sol no eclipse a pontos natais calculados, sem confundir magnitude astronômica com importância simbólica. Para ano completo manter planetas lentos por padrão; usar --fast em intervalos menores conforme necessidade. Relatar primeiro eventos exatos, depois tendências e ações de reflexão.
