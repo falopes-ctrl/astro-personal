@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 2.1.0
+- Oito novas habilidades e catálogo bibliográfico com acesso a fontes públicas.
+- Profecções anuais, síntese por orbe, estrelas fixas condicionais e diário sem persistência.
+- 11 novos testes e 19 testes de regressão aprovados localmente.
+
+# Histórico de versões
+
 ## 2.0.0
 - Ampliação de quatro para doze habilidades.
 - Novos modos de cálculo e verificações locais.

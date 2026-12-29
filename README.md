@@ -1,4 +1,4 @@
-# Astro Personal 2.0
+# Astro Personal 2.1
 
 **Assistente de astrologia pessoal de código aberto, em português brasileiro, com cálculos astronômicos reproduzíveis e interpretação simbólica responsável.**
 
@@ -33,11 +33,21 @@ python skills/mapa-natal/scripts/astro2.py eclipses --at 2024-01-01 --end 2025-0
 python skills/mapa-natal/scripts/test_astro2.py
 ```
 
-O arquivo `plugin.json` e as 12 habilidades destinam-se a clientes compatíveis com o formato de plugins de agentes. A publicação neste GitHub não equivale à aprovação ou disponibilização no diretório de plugins do ChatGPT. Os atalhos como `/mapa`, `/carreira`, `/sinastria` e `/ano` são instruções conversacionais, não endpoints ou comandos registrados no ChatGPT.
+O arquivo `plugin.json` e as 20 habilidades destinam-se a clientes compatíveis com o formato de plugins de agentes. A publicação neste GitHub não equivale à aprovação ou disponibilização no diretório de plugins do ChatGPT. Os atalhos como `/mapa`, `/carreira`, `/sinastria` e `/ano` são instruções conversacionais, não endpoints ou comandos registrados no ChatGPT.
 
+## Novidades da versão 2.1
+Oito novas habilidades: biblioteca astrológica, interpretação profunda, astrologia psicológica, helenística, estrelas fixas, ciclos de vida, auditoria interpretativa e diário voluntário. As três obras históricas têm links públicos verificados; seis referências modernas estão catalogadas, sem redistribuição dos livros. Consulte o [catálogo](skills/biblioteca-astrologica/references/catalogo.md) e o [guia interpretativo original](skills/biblioteca-astrologica/references/guia-original.md).
+ 
+```bash
+python skills/mapa-natal/scripts/astro21.py profection --birth-date 2000-01-01 --at 2026-01-01 --asc-sign 0
+python skills/mapa-natal/scripts/astro21.py stars --at 2000-01-01T12:00 --tz UTC
+python skills/mapa-natal/scripts/test_astro21.py
+```
+As estrelas dependem do catálogo Swiss disponível; a versão não distribui esse catálogo. No teste local, Spica disponível; cinco outras estrelas não encontradas, exibidas explicitamente. A função de diário apenas lê arquivo fornecido pelo usuário e não persiste dados. A interpretação não é validada como previsão científica. Foram executados 30 testes locais.
+ 
 ## Estrutura
 - `skills/mapa-natal/scripts/`: motor, extensões, CLI e testes.
-- `skills/`: 12 especialidades interpretativas e instruções.
+- `skills/`: 20 especialidades interpretativas e instruções.
 - [Comandos](skills/astro-orquestrador/references/comandos.md)
 - [Auditoria e limitações](skills/astro-orquestrador/references/auditoria.md)
 - [Fontes e bibliografia](skills/astro-orquestrador/references/fontes.md)

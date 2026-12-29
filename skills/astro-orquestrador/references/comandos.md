@@ -21,3 +21,16 @@ Todos são atalhos tratados pelo orquestrador, sem servidor ou registro de slash
 | /ajuda | lista de comandos |
 
 CLI local: `python astro2.py natal --birth 2000-01-01T12:00 --tz UTC --lat 0 --lon 0 --svg`. Datas de exemplo fictícias. Para modos de intervalo, --at e --end (ISO no fuso indicado). --fast inclui Sol a Vênus e Lua no calendário (máx. 366 dias). Para sinastria use --birth2 --tz2 --lat2 --lon2. Para retorno solar use --year e opcionalmente --return-lat --return-lon. Eleição usa os dois últimos parâmetros para o local do evento. Dados pessoais apenas na sessão, nunca em fixtures, pacote ou APIs externas.
+
+### 2.1
+| Comando | Roteamento |
+|---|---|
+| /biblioteca | biblioteca-astrologica |
+| /interpretar | interpretacao-profunda, synthesis |
+| /psicologica | astrologia-psicologica |
+| /profeccao | astrologia-helenistica, profection |
+| /estrelas | estrelas-fixas, stars |
+| /ciclos | ciclos-de-vida |
+| /revisar | auditoria-interpretativa |
+| /diario | diario-astrologico, diary |
+São atalhos de conversa, não comandos registrados. CLI adicional: python astro21.py --help.
