@@ -1,4 +1,4 @@
-# Astro Personal 2.1
+# Astro Personal 2.2
 
 **Assistente de astrologia pessoal de código aberto, em português brasileiro, com cálculos astronômicos reproduzíveis e interpretação simbólica responsável.**
 
@@ -33,7 +33,18 @@ python skills/mapa-natal/scripts/astro2.py eclipses --at 2024-01-01 --end 2025-0
 python skills/mapa-natal/scripts/test_astro2.py
 ```
 
-O arquivo `plugin.json` e as 20 habilidades destinam-se a clientes compatíveis com o formato de plugins de agentes. A publicação neste GitHub não equivale à aprovação ou disponibilização no diretório de plugins do ChatGPT. Os atalhos como `/mapa`, `/carreira`, `/sinastria` e `/ano` são instruções conversacionais, não endpoints ou comandos registrados no ChatGPT.
+O arquivo `plugin.json` e as 22 habilidades destinam-se a clientes compatíveis com o formato de plugins de agentes. A publicação neste GitHub não equivale à aprovação ou disponibilização no diretório de plugins do ChatGPT. Os atalhos como `/mapa`, `/carreira`, `/sinastria` e `/ano` são instruções conversacionais, não endpoints ou comandos registrados no ChatGPT.
+
+## Novidades da versão 2.2
+Duas habilidades adicionais: consulta documental e síntese multiautor. Busca lexical local de PDFs fornecidos pelo usuário, por página física, sem persistir texto ou transmitir dados. OCR opcional usa Tesseract e idioma instalado localmente. O projeto público não distribui livros, OCR, índices privados ou dados pessoais.
+
+```bash
+python -m pip install -r requirements-documental.txt
+python skills/consulta-documental/scripts/biblioteca22.py --pdf arquivo.pdf --query "trânsitos Saturno"
+python skills/consulta-documental/scripts/test_biblioteca22.py
+```
+
+Para PDF digitalizado, acrescente `--ocr --lang por --start 1 --end 10` se tiver Tesseract com idioma português instalado. Verifique visualmente a página encontrada; busca lexical não é RAG semântico ou leitura integral. Consulte o [protocolo original](skills/sintese-multiautor/references/protocolo-original.md). Os 37 testes locais passaram; a interpretação astrológica permanece simbólica.
 
 ## Novidades da versão 2.1
 Oito novas habilidades: biblioteca astrológica, interpretação profunda, astrologia psicológica, helenística, estrelas fixas, ciclos de vida, auditoria interpretativa e diário voluntário. As três obras históricas têm links públicos verificados; seis referências modernas estão catalogadas, sem redistribuição dos livros. Consulte o [catálogo](skills/biblioteca-astrologica/references/catalogo.md) e o [guia interpretativo original](skills/biblioteca-astrologica/references/guia-original.md).
@@ -47,7 +58,7 @@ As estrelas dependem do catálogo Swiss disponível; a versão não distribui es
  
 ## Estrutura
 - `skills/mapa-natal/scripts/`: motor, extensões, CLI e testes.
-- `skills/`: 20 especialidades interpretativas e instruções.
+- `skills/`: 22 especialidades interpretativas e instruções.
 - [Comandos](skills/astro-orquestrador/references/comandos.md)
 - [Auditoria e limitações](skills/astro-orquestrador/references/auditoria.md)
 - [Fontes e bibliografia](skills/astro-orquestrador/references/fontes.md)

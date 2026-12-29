@@ -1,3 +1,9 @@
+# Versão 2.2.0
+- Consulta documental local e síntese multiautor.
+- Busca lexical por página com OCR opcional e sem persistência de texto.
+- 7 testes adicionais; 30 testes de regressão aprovados localmente.
+- Bibliografia e protocolos originais; sem livros protegidos, índices privados ou dados pessoais.
+
 # Histórico de versões
 
 ## 2.1.0

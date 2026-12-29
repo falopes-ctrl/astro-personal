@@ -12,3 +12,6 @@ Repositórios são referências, não código incorporado. O pacote contém os s
 Somente referências bibliográficas, não acervo digital, não afirmar consulta integral ou reproduzir textos:
 Robert Hand, Planets in Transit; Stephen Arroyo, Astrology, Psychology and the Four Elements; Liz Greene, Saturn: A New Look at an Old Devil; Howard Sasportas, The Twelve Houses; Steven Forrest, The Inner Sky; Chris Brennan, Hellenistic Astrology; Demetra George, Ancient Astrology in Theory and Practice; Bernadette Brady, Predictive Astrology; John Frawley, The Horary Textbook; Martin Schulman, Karmic Astrology; Dane Rudhyar, The Astrology of Personality; Robert Pelletier, Planets in Aspect.
 Separar astrologia moderna/psicológica, tradicional/helenística, horária e cármica; não misturar regras incompatíveis, nem transformar simbolismo em afirmações científicas. Horária e cármica são referências interpretativas, não módulos de cálculo validados.
+
+## Dependências opcionais de consulta documental (2.2)
+PyMuPDF 1.26.6: metadados do pacote instalado indicam licenciamento duplo GNU AGPL 3.0 ou comercial Artifex; instalado separadamente, não redistribuído. Tesseract é executável local opcional, não incluído. A edição pública mantém a licença AGPL-3.0-only e não contém arquivos de livros modernos. Verifique requisitos e licenças das dependências de sua instalação.

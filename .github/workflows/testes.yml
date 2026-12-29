@@ -18,3 +18,5 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python skills/mapa-natal/scripts/test_astro2.py
       - run: python skills/mapa-natal/scripts/test_astro21.py
+      - run: python -m pip install -r requirements-documental.txt
+      - run: python skills/consulta-documental/scripts/test_biblioteca22.py

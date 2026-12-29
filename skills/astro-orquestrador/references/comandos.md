@@ -34,3 +34,10 @@ CLI local: `python astro2.py natal --birth 2000-01-01T12:00 --tz UTC --lat 0 --l
 | /revisar | auditoria-interpretativa |
 | /diario | diario-astrologico, diary |
 São atalhos de conversa, não comandos registrados. CLI adicional: python astro21.py --help.
+
+### 2.2
+| Comando | Roteamento |
+|---|---|
+| /consultar-livro | consulta-documental |
+| /interpretacao-integrada | sintese-multiautor |
+Atalhos conversacionais, não ferramentas MCP. CLI local opcional: python skills/consulta-documental/scripts/biblioteca22.py --pdf arquivo.pdf --query "trânsitos Saturno" --start 20 --end 40. Requer PyMuPDF; OCR opcional requer Tesseract local.

@@ -10,3 +10,5 @@ Usar Swiss Ephemeris ou Kerykeion, verificar API da versão instalada. Estas té
 
 ## Motor v2
 Use `astro2.py solar-return|progressions|synastry|returns`. Local do retorno é opcional e separado do natal. Progressões só de planetas, sem casas progredidas. Composto não inclui casas nem ângulos; ponto médio oposto exatamente retorna nulo. Sinastria: orbe 6° fixo padrão, sobreposição de casas quando coordenadas e hora válidas; nenhuma pontuação de afinidade, diagnóstico ou atribuição de intenção alheia. Retornos podem ocorrer várias vezes; delimite intervalo e revele passagens.
+
+2.2: diferencie mapas individuais, aspectos cruzados e contexto factual; use sintese-multiautor e consulta-documental para referências autorizadas. Não use sinastria para afirmar fidelidade, caráter ou destino.

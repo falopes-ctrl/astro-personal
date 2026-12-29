@@ -10,3 +10,6 @@ Chiron indisponível no ambiente de teste por falta de arquivos Swiss; valor nul
 
 ## 2.1
 20 habilidades; 19 testes de regressão anteriores e 11 testes de versão 2.1, executados no ambiente Python 3.12/PySwissEph 2.10.3.2. Sem catálogo estelar externo, Spica disponível e cinco estrelas indisponíveis; método retorna diagnóstico por estrela. A validação é interna, não comparação astronômica independente. O catálogo histórico é composto de links públicos, não arquivos dos livros; as referências modernas não foram lidas integralmente. Diário sem persistência automática.
+
+## 2.2 — consulta documental
+22 habilidades. 19 testes do motor 2.0, 11 testes do 2.1 e 7 de consulta documental aprovados localmente. Testes de PDF sintético cobrem extração, paginação, classificação lexical, normalização, limites e ausência de trechos no retorno. O buscador opcional usa PyMuPDF e, quando explicitamente solicitado, Tesseract instalado localmente. As verificações não demonstram eficácia astrológica nem garantem disponibilidade da Biblioteca no host; a consulta depende de acesso autorizado aos documentos no momento. Nenhum PDF ou texto OCR integra o pacote. Dependências externas não são empacotadas.

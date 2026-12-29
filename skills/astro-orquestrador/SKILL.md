@@ -18,3 +18,6 @@ Se dados natais forem incertos, calcule extremos e omita ângulos/casas quando h
 
 ## Versão 2.1 — biblioteca e novos módulos
 Encaminhe pedidos de fontes à biblioteca-astrologica; leitura integrada à interpretacao-profunda; reflexão à astrologia-psicologica; profecções à astrologia-helenistica; conjunções de estrelas fixas à estrelas-fixas; planejamento reflexivo à ciclos-de-vida; checagem à auditoria-interpretativa; registro voluntário à diario-astrologico. Use astro21.py para operações novas. Nenhuma obra moderna integral foi incluída; o catálogo links públicos e o guia original são recursos locais. Declarações de consulta devem ser verificáveis. Não grave dados automaticamente.
+
+## 2.2 — consulta documental
+Encaminhe consulta bibliográfica à consulta-documental e leituras aprofundadas à sintese-multiautor. Use somente arquivos fornecidos ou autorizados pelo usuário. Não declare que PDFs estão incorporados no pacote nem que foram lidos integralmente. Leia páginas pertinentes em fontes disponíveis no momento; se inacessíveis, não simule citação.
