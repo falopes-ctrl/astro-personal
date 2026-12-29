@@ -1,6 +1,6 @@
 # Termos de uso — Astro Personal
 
-Versão 2.2.0 — 28/12/2026. Projeto mantido por Fabio Lopes.
+Versão 2.3.0 — 28/12/2026. Projeto mantido por Fabio Lopes.
 
 O Astro Personal é gratuito, de código aberto, destinado a entretenimento, estudo e reflexão simbólica. Astrologia não é método cientificamente validado para prever eventos ou resultados pessoais. O plugin não garante previsões, compatibilidade, resultados financeiros ou profissionais e não substitui aconselhamento médico, psicológico, jurídico ou financeiro qualificado.
 

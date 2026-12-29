@@ -41,3 +41,12 @@ São atalhos de conversa, não comandos registrados. CLI adicional: python astro
 | /consultar-livro | consulta-documental |
 | /interpretacao-integrada | sintese-multiautor |
 Atalhos conversacionais, não ferramentas MCP. CLI local opcional: python skills/consulta-documental/scripts/biblioteca22.py --pdf arquivo.pdf --query "trânsitos Saturno" --start 20 --end 40. Requer PyMuPDF; OCR opcional requer Tesseract local.
+
+### 2.3
+| Comando | Roteamento |
+|---|---|
+| /precisao | precision23.py status; astro2.py audit |
+| /validar | astro2.py validate |
+| /sensibilidade | astro2.py sensitivity |
+| /casas | astro2.py houses |
+| /asteroides, /quiron | astro2.py asteroids |

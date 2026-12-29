@@ -8,3 +8,6 @@ __pycache__/
 *.se3
 *.zip
 .DS_Store
+*.bsp
+ephemeris/
+*.pdf

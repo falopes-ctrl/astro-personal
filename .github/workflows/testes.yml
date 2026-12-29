@@ -20,3 +20,6 @@ jobs:
       - run: python skills/mapa-natal/scripts/test_astro21.py
       - run: python -m pip install -r requirements-documental.txt
       - run: python skills/consulta-documental/scripts/test_biblioteca22.py
+      - run: python -m pip install -r requirements-precision.txt
+      - run: python skills/mapa-natal/scripts/precision23.py setup
+      - run: python skills/mapa-natal/scripts/test_precision23.py

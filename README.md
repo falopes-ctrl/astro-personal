@@ -1,4 +1,4 @@
-# Astro Personal 2.2
+# Astro Personal 2.3
 
 **Assistente de astrologia pessoal de código aberto, em português brasileiro, com cálculos astronômicos reproduzíveis e interpretação simbólica responsável.**
 
@@ -33,8 +33,25 @@ python skills/mapa-natal/scripts/astro2.py eclipses --at 2024-01-01 --end 2025-0
 python skills/mapa-natal/scripts/test_astro2.py
 ```
 
-O arquivo `plugin.json` e as 22 habilidades destinam-se a clientes compatíveis com o formato de plugins de agentes. A publicação neste GitHub não equivale à aprovação ou disponibilização no diretório de plugins do ChatGPT. Os atalhos como `/mapa`, `/carreira`, `/sinastria` e `/ano` são instruções conversacionais, não endpoints ou comandos registrados no ChatGPT.
+O arquivo `plugin.json` e as 24 habilidades destinam-se a clientes compatíveis com o formato de plugins de agentes. A publicação neste GitHub não equivale à aprovação ou disponibilização no diretório de plugins do ChatGPT. Os atalhos como `/mapa`, `/carreira`, `/sinastria` e `/ano` são instruções conversacionais, não endpoints ou comandos registrados no ChatGPT.
 
+## Novidades da versão 2.3 — precisão e validação
+- Motor Swiss com arquivos DE441 verificados por SHA-256; fallback Moshier informado e modo estrito.
+- Quíron, Ceres, Palas, Juno, Vesta e Pholus, com casas opcionais e aspectos de 2°.
+- Comparação de longitudes planetárias com Skyfield/JPL DE440s no mesmo TT, com delta T dos dois motores informado.
+- Teste de sensibilidade do horário natal, comparação Placidus/signos inteiros/casas iguais.
+- 48 testes locais aprovados, inclusive 11 novos. Máxima diferença observada nas quatro datas de teste: aproximadamente 0,006 segundo de arco. Não é garantia universal.
+ 
+```bash
+python -m pip install -r requirements-precision.txt
+python skills/mapa-natal/scripts/precision23.py setup
+python skills/mapa-natal/scripts/precision23.py status
+python skills/mapa-natal/scripts/astro2.py validate --at 2027-07-01T12:00 --tz UTC --backend swiss
+python skills/mapa-natal/scripts/astro2.py asteroids --birth 2000-01-01T12:00 --tz UTC --backend swiss
+python skills/mapa-natal/scripts/test_precision23.py
+```
+O setup explícito baixa ~34 MB de dados públicos, nunca dados natais; os cálculos não fazem chamadas de rede. Sem arquivos, o modo auto informa Moshier; o modo swiss exige os três arquivos íntegros. O kernel JPL e Skyfield são opcionais. Consulte [precisão e fontes](skills/astro-orquestrador/references/precisao23.md). Os binários não estão versionados neste GitHub; baixam-se das fontes oficiais. 
+ 
 ## Novidades da versão 2.2
 Duas habilidades adicionais: consulta documental e síntese multiautor. Busca lexical local de PDFs fornecidos pelo usuário, por página física, sem persistir texto ou transmitir dados. OCR opcional usa Tesseract e idioma instalado localmente. O projeto público não distribui livros, OCR, índices privados ou dados pessoais.
 
@@ -58,13 +75,13 @@ As estrelas dependem do catálogo Swiss disponível; a versão não distribui es
  
 ## Estrutura
 - `skills/mapa-natal/scripts/`: motor, extensões, CLI e testes.
-- `skills/`: 22 especialidades interpretativas e instruções.
+- `skills/`: 24 especialidades interpretativas e instruções.
 - [Comandos](skills/astro-orquestrador/references/comandos.md)
 - [Auditoria e limitações](skills/astro-orquestrador/references/auditoria.md)
 - [Fontes e bibliografia](skills/astro-orquestrador/references/fontes.md)
 
 ## Limitações importantes
-A implementação usa Moshier via PySwissEph; Quíron exige arquivos Swiss não incluídos. Eclipses globais não indicam visibilidade local; astrocartografia e eleição usam amostragens. Não há validação independente completa nem garantia de previsão astrológica. O projeto não inclui bibliotecas de terceiros, efemérides proprietárias ou obras protegidas.
+O motor usa Swiss com arquivos íntegros ou Moshier explicitamente. Quíron e os demais corpos extras requerem Swiss; validação JPL requer Skyfield e o kernel. Eclipses globais não indicam visibilidade local; astrocartografia e eleição usam amostragens. A comparação independente cobre longitudes, não casas, asteroides ou toda data. Não há garantia de previsão astrológica. O GitHub não inclui binários de efemérides, bibliotecas ou obras protegidas.
 
 ## Privacidade
 Os scripts locais não fazem chamadas de rede. Datas de nascimento, horários, localização e resultados devem ser tratados como dados pessoais. Não envie dados reais em issues, pull requests ou arquivos de teste. Os testes usam dados fictícios. Clientes de IA e seus respectivos serviços possuem políticas de dados próprias.

@@ -3,6 +3,7 @@ import math
 from datetime import timedelta
 from zoneinfo import ZoneInfo
 import swisseph as swe
+import astro
 from astro import PLANETS, ASPECTS, delta, position, point, natal, aspects, dt, jd, house
 
 def event_time(j, tz):
@@ -88,7 +89,7 @@ def eclipses(a,b,tz):
     for kind,fn in [("solar",swe.sol_eclipse_when_glob),("lunar",swe.lun_eclipse_when)]:
         cursor=a-1e-5
         while True:
-            flags,times=fn(cursor,swe.FLG_MOSEPH)
+            flags,times=fn(cursor,astro.FLAGS & (swe.FLG_SWIEPH|swe.FLG_MOSEPH))
             t=times[0]
             if t>b: break
             if t>=a: out.append(dict(event_time(t,tz),kind=kind,flags=flags))
@@ -131,11 +132,13 @@ def extras(j,points,cusps):
         sun,moon,asc=[points[n]["longitude"] for n in ("Sun","Moon","ASC")]
         day=points["Sun"]["house"] in range(7,13)
         out["Part of Fortune"]=point((asc+(moon-sun)*(1 if day else -1))%360,c=cusps)
-    try:
-        x,flags=swe.calc_ut(j,swe.CHIRON,swe.FLG_SWIEPH|swe.FLG_SPEED)
-        if not flags&swe.FLG_SWIEPH: raise ValueError("Swiss file unavailable")
-        out["Chiron"]=point(x[0],x[3],cusps)
-    except (swe.Error,ValueError): out["Chiron"]=None
+    for name, code in [("Chiron",swe.CHIRON),("Ceres",swe.CERES),("Pallas",swe.PALLAS),("Juno",swe.JUNO),("Vesta",swe.VESTA),("Pholus",swe.PHOLUS)]:
+        try:
+            astro.require_swiss(j)
+            x=astro.calc(j,code)
+            out[name]=point(x[0],x[3],cusps)
+        except (swe.Error,RuntimeError,ValueError):
+            out[name]=None
     return out
 
 def angular_lines(j,step=5):
@@ -143,8 +146,7 @@ def angular_lines(j,step=5):
     gst=swe.sidtime(j)*15
     out={}
     for n,p in PLANETS.items():
-        eq,flags=swe.calc_ut(j,p,swe.FLG_MOSEPH|swe.FLG_EQUATORIAL)
-        if not flags&swe.FLG_MOSEPH: raise RuntimeError("Backend inesperado")
+        eq=astro.calc(j,p,swe.FLG_EQUATORIAL)
         ra,dec=eq[:2]
         lines={"MC":delta(ra,gst),"IC":delta(ra+180,gst),"ASC":[],"DSC":[]}
         for lat in range(-85,86,step):

@@ -1,3 +1,9 @@
+# Versão 2.3.0
+- Efemérides verificadas Swiss DE441, modo estrito e fallback explícito.
+- Skyfield/DE440s para comparação local de longitudes, com instante TT comum.
+- Seis asteroides/centauros, análise de sensibilidade e três sistemas de casas.
+- 24 habilidades, 48 testes locais aprovados; sem PDFs, dados pessoais ou binários no GitHub.
+
 # Versão 2.2.0
 - Consulta documental local e síntese multiautor.
 - Busca lexical por página com OCR opcional e sem persistência de texto.

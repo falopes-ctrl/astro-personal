@@ -9,3 +9,6 @@ Compute Sol, Lua, Mercúrio, Vênus, Marte, Júpiter, Saturno, Urano, Netuno e P
 
 ## Motor v2
 `scripts/astro2.py natal` estende a CLI com pontos extras, regentes tradicionais, aspectos menores (2°) e SVG esquemático opcional. Use astro.py como dependência e advanced.py como módulo de cálculo. Sem coordenadas, não há casas. Sem horário, faça série de amostras no dia local (incluindo extremos) para reportar somente posições estáveis, sem casas; não trate uma hora arbitrária como natal real. Chiron retorna nulo sem arquivos Swiss autorizados. Parte da Fortuna: Sol acima/abaixo do horizonte por casa, convenção dia/noite; limite perto do horizonte. Não confundir Lilith média (apogeu lunar) com asteroide.
+
+## Motor 2.3
+Use astro2.py com precision23.py. Swiss (DE441) se arquivos íntegros, Moshier explicitamente informado no fallback auto. `--backend swiss` é estrito; não aceite fallback silencioso. A rotina natal agora inclui seis corpos extras (nulos se indisponíveis); modo asteroids agrega aspectos separados de 2°. Use sensitivity para as amostras de horário e houses para comparação independente de convenções de casas; validate para cotejo astronômico de posições, não da interpretação. Confira a cidade do retorno solar. Consulte ../precisao-astronomica/SKILL.md.

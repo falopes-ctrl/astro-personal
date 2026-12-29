@@ -21,3 +21,6 @@ Encaminhe pedidos de fontes à biblioteca-astrologica; leitura integrada à inte
 
 ## 2.2 — consulta documental
 Encaminhe consulta bibliográfica à consulta-documental e leituras aprofundadas à sintese-multiautor. Use somente arquivos fornecidos ou autorizados pelo usuário. Não declare que PDFs estão incorporados no pacote nem que foram lidos integralmente. Leia páginas pertinentes em fontes disponíveis no momento; se inacessíveis, não simule citação.
+
+## 2.3 — precisão e asteroides
+Acione precisao-astronomica antes de afirmar que um resultado foi calculado com Swiss ou validado em JPL. Use astro2.py com precision23.py no mesmo diretório; consulte references/precisao23.md. Acione asteroides-e-centauros em pedidos de Quíron, Ceres, Palas, Juno, Vesta e Pholus. Prefira Swiss com arquivos verificados; se indisponível, informe Moshier ou peça acesso aos arquivos. A comparação Skyfield é opcional e deve ser executada para a data em questão; não é validação das interpretações. Em análises anuais, use sensitivity se hora natal aproximada; confirme o local de retorno. Os atalhos novos constam em references/comandos.md.
