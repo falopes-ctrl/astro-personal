@@ -26,6 +26,10 @@
 <article><small>02 / Swiss Ephemeris</small><h2 data-pt="Confira os cálculos">Check the calculations</h2><p data-pt="Compare longitudes planetárias com dados JPL DE440s usando a extensão opcional de precisão.">Cross-check planetary longitudes against JPL DE440s with the optional precision tools.</p></article>
 <article><small>03 / PT-BR</small><h2 data-pt="24 habilidades de IA">24 AI skills</h2><p data-pt="Explore sinastria, ciclos e interpretações simbólicas em português com assistentes compatíveis.">Explore synastry, cycles and symbolic readings in Brazilian Portuguese with compatible assistants.</p></article>
 </section>
+<aside id="geo" hidden>
+<p data-pt="Quer incluir esta visita nas estatísticas por país? Se aceitar, o GoatCounter receberá seu IP e dados básicos do navegador para estimar o país. A escolha vale só para esta visita.">Include this visit in country statistics? If you agree, GoatCounter will receive your IP address and basic browser information to estimate your country. Your choice applies only to this visit.</p>
+<nav><button id="yes" data-pt="Aceitar">Allow</button><button id="no" data-pt="Recusar">Decline</button><a href="https://www.goatcounter.com/privacy" rel="noreferrer" data-pt="Privacidade do GoatCounter">GoatCounter privacy</a></nav>
+</aside>
 <footer><p data-pt="A astrologia é uma tradição simbólica sem validade científica como método de previsão. Use dados fictícios em discussões públicas.">Astrology is a symbolic tradition with no scientifically established predictive power. Use fictional data in public discussions.</p><nav><a href="https://github.com/falopes-ctrl/astro-personal/blob/main/PRIVACIDADE.md" data-pt="Privacidade">Privacy</a><a href="https://github.com/falopes-ctrl/astro-personal/issues" data-pt="Suporte">Support</a></nav></footer>
 <script>
 const toggle=document.querySelector('#lang'),guide=document.querySelector('#guide');
@@ -38,4 +42,18 @@ function translate(pt){
 }
 toggle.onclick=()=>translate(document.documentElement.lang==='en');
 translate(navigator.language.startsWith('pt'));
+// Enable only after verifying ownership of a dedicated GoatCounter site.
+const analyticsSite='';
+if (/^[a-z0-9-]+$/.test(analyticsSite) && navigator.doNotTrack!=='1' && !navigator.globalPrivacyControl){
+ const box=document.querySelector('#geo');
+ box.hidden=false;
+ document.querySelector('#no').onclick=()=>{box.hidden=true};
+ document.querySelector('#yes').onclick=()=>{
+  if(box.hidden)return;
+  box.hidden=true;
+  const pixel=new Image();
+  pixel.referrerPolicy='no-referrer';
+  pixel.src='https://'+analyticsSite+'.goatcounter.com/count?p=/astro-personal/';
+ };
+}
 </script></body></html>
