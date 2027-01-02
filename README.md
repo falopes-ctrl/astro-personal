@@ -1,5 +1,10 @@
 # Astro Personal 2.3
 
+[**English guide**](README.en.md) · [Português do Brasil](#recursos)
+
+Open-source Python tools for natal charts, transits and synastry. Calculate locally, export JSON or SVG, and cross-check planetary longitudes with JPL data. Includes 24 AI assistant skills in Brazilian Portuguese.
+
+
 **Assistente de astrologia pessoal de código aberto, em português brasileiro, com cálculos astronômicos reproduzíveis e interpretação simbólica responsável.**
 
 O Astro Personal une um motor local de cálculos à organização de habilidades para assistentes de IA. A astrologia é uma tradição simbólica, não uma técnica cientificamente validada de previsão. Não use o projeto como substituto de orientação médica, financeira, jurídica ou profissional.
