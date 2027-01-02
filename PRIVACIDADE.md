@@ -25,3 +25,9 @@ O buscador opcional lê apenas o PDF que o próprio usuário indicar, retorna n�
 
 ## Efemérides e validação
 O setup explícito transfere somente quatro arquivos públicos das fontes oficiais; nenhum dado natal integra a solicitação. O motor e a comparação com JPL executam localmente, sem chamadas de rede, banco de dados próprio ou telemetria.
+
+## Página pública e estatísticas
+
+A página de apresentação está hospedada no GitHub Pages e segue a [política de privacidade do GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). O mantenedor arquiva localmente métricas agregadas de tráfego do repositório e de downloads dos arquivos de versões. Essas estatísticas não identificam o país de quem clona o projeto.
+
+Quando a opção de estatísticas por país estiver disponível na página, você poderá aceitar ou recusar a cada visita. Só após aceitar, o navegador solicitará uma imagem de contagem ao [GoatCounter](https://www.goatcounter.com/privacy). O serviço receberá o IP e informações básicas do navegador para estimar o país. A página envia um caminho fixo, sem parâmetros da URL visitada, dados natais ou endereço de referência. A escolha não interfere nos downloads. O relatório usa contagens agregadas. Sem a opção ativa, a página não faz essa solicitação.
